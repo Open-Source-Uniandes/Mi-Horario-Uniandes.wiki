@@ -8,7 +8,7 @@ Las reuniones serán bastante cortas, cada miembro mencionará el trabajado real
 
 # ¿Cuánto durarán?  
 
-Entre 15 y 60 minutos 
+Los tiempos de las reuniones pueden variar, pero normalmente están en un rango de 15 a 60 minutos.
 
 # ¿Qué hará cada miembro en la semana?  
 
