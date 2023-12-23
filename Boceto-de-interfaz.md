@@ -1,1 +1,1 @@
-https://www.figma.com/file/RXbNHX8ZYOzTRj96mPfTDk/Front-End?type=design&t=9IdxzCrfUwCiTGNJ-6
+El boceto inicial de la aplicación se encuentra [aqui](https://www.figma.com/file/RXbNHX8ZYOzTRj96mPfTDk/Front-End?type=design&t=9IdxzCrfUwCiTGNJ-6)
