@@ -16,4 +16,4 @@ Cada miembro debe comprometerse a realizar su parte del trabajo asignado, si el 
 
 # ¿Si un miembro no cumple con sus responsabilidades, cómo podemos mitigar los efectos? 
 
-Las tareas se distribuirán en equipos de dos integrantes cada uno, de esta manera, se minimizarán las repercusiones en el caso de que algún integrante no cumpla con sus responsabilidades. Si esto ocurre, la tarea tendrá que redistribuirse y planearse para ser realizada en un plano no posterior a tres días de la fecha inicial. 
+Las tareas se distribuirán en equipos de dos integrantes cada uno, de esta manera, se minimizarán las repercusiones en el caso de que algún integrante no cumpla con sus responsabilidades. Si esto ocurre, la tarea tendrá que redistribuirse y planearse para ser realizada en un plazo no posterior a tres días de la fecha inicial. 
