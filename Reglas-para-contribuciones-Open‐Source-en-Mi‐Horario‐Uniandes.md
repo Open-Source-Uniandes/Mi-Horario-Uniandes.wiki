@@ -18,7 +18,7 @@ Antes de enviar una solicitud de extracción (pull request), asegúrate de que t
 Cuando estés listo para contribuir, crea una solicitud de extracción desde tu rama hacia la rama principal del repositorio. Proporciona información detallada sobre los cambios realizados y las razones detrás de ellos.
 
 ## Revisión del Código
-Los colaboradores y mantenedores revisarán tu código. Asegúrate de responder a cualquier comentario y realizar ajustes según sea necesario.
+Los colaboradores y los administradores del repositorio revisarán tu código. Asegúrate de responder a cualquier comentario y realizar ajustes según sea necesario.
 
 ## Fusión (Merge)
 Una vez que tu código ha sido aprobado, se fusionará con la rama principal. Los mantenedores realizarán la fusión después de revisar y aprobar la contribución.
