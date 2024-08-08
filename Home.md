@@ -15,6 +15,7 @@ Esta wiki proporciona información esencial sobre el proyecto, incluyendo explic
 ## Documentación del Código
 
 - **[Estructura del Proyecto](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Estructura-de-carpetas)**: Entiende la organización del código y los subdirectorios del proyecto.
+- **[Conocimientos técnicos necesarios](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Conocimientos-t%C3%A9cnicos-necesarios)**: Identifica las tecnologías y conocimientos usadas en el proyecto.
 
 ---
 
