@@ -1,11 +1,20 @@
-Bienvenido a la wiki del proyecto, aqui incluimos explicacion del codigo, pautas del trabajo en equipo y diseños iniciales de la aplicacion
+# Bienvenido a la Wiki del Proyecto
 
-# Diseños y diagramas iniciales
-- [Boceto interfaz](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Boceto-de-interfaz)
+Esta wiki proporciona información esencial sobre el proyecto, incluyendo explicaciones del código, pautas para el trabajo en equipo y diseños iniciales de la aplicación.
 
-# Pautas de trabajo en equipo 
-- [Reglas de funcionamiento](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-de-funcionamiento)
-- [Reglas para contribuciones Open‐Source en Mi‐Horario‐Uniandes](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-para-contribuciones-Open%E2%80%90Source-en-Mi%E2%80%90Horario%E2%80%90Uniandes)
+## Diseños y Diagramas Iniciales
 
-# Documentación del codigo
-- [Estructura del proyecto](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-de-funcionamiento)
+- **[Boceto de Interfaz](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Boceto-de-interfaz)**: Visualiza los primeros bocetos y diseños de la interfaz de usuario.
+
+## Pautas de Trabajo en Equipo
+
+- **[Reglas de Funcionamiento](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-de-funcionamiento)**: Consulta las normas y directrices para una colaboración eficaz dentro del equipo.
+- **[Reglas para Contribuciones Open-Source](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-para-contribuciones-Open%E2%80%90Source-en-Mi%E2%80%90Horario%E2%80%90Uniandes)**: Revisa las reglas para contribuir al proyecto de manera abierta y efectiva.
+
+## Documentación del Código
+
+- **[Estructura del Proyecto](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Estructura-de-carpetas)**: Entiende la organización del código y los subdirectorios del proyecto.
+
+---
+
+Para más detalles y actualizaciones, revisa los enlaces proporcionados. Si tienes preguntas o necesitas más información, no dudes en contactar con el equipo.
