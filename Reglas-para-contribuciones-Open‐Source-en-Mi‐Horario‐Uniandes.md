@@ -12,7 +12,7 @@ Antes de realizar cualquier cambio, crea una rama en tu repositorio local. Utili
 Realiza los cambios necesarios en tu rama local. Asegúrate de seguir las mejores prácticas de codificación y las convenciones establecidas en el proyecto.
 
 ## Pruebas
-Antes de enviar una solicitud de extracción (pull request), asegúrate de que tu código funcione correctamente. Ejecuta pruebas unitarias y realiza pruebas manuales si es necesario.
+Antes de enviar una solicitud de pull request, asegúrate de que tu código funcione correctamente. Ejecuta pruebas unitarias y realiza pruebas manuales si es necesario.
 
 ## Solicitud de incorporación en la rama principal (Pull Request)
 Cuando estés listo para contribuir, crea una solicitud de extracción desde tu rama hacia la rama principal del repositorio. Proporciona información detallada sobre los cambios realizados y las razones detrás de ellos.
@@ -27,7 +27,7 @@ Una vez que tu código ha sido aprobado, se fusionará con la rama principal. Lo
 # Pautas para Contribuciones
 ## Formato del Código
 - Sigue las convenciones de estilo de código del proyecto.
-- Utiliza comentarios descriptivos para explicar el propósito de las funciones o secciones de código.
+- Utiliza comentarios descriptivos para explicar el propósito de las funciones y componentes.
 
 ## Documentación
 - Proporciona documentación clara y concisa para cualquier nueva función o cambio importante.
