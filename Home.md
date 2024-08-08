@@ -10,7 +10,7 @@ Esta wiki proporciona información esencial sobre el proyecto, incluyendo explic
 
 - **[Reglas de Funcionamiento](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-de-funcionamiento)**: Consulta las normas y directrices para una colaboración eficaz dentro del equipo.
 - **[Reglas para Contribuciones Open-Source](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Reglas-para-contribuciones-Open%E2%80%90Source-en-Mi%E2%80%90Horario%E2%80%90Uniandes)**: Revisa las reglas para contribuir al proyecto de manera abierta y efectiva.
-- **[Pautas sugeridas al escribir codigo]()**: Revisa las convenciones que maneja el proyecto a la hora de escribir codigo.
+- **[Pautas sugeridas al escribir codigo](https://github.com/Open-Source-Uniandes/Mi-Horario-Uniandes/wiki/Pautas-sugeridas-al-escribir-codigo)**: Revisa las convenciones que maneja el proyecto a la hora de escribir código.
 
 ## Documentación del Código
 
