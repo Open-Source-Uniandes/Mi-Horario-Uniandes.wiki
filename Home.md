@@ -19,4 +19,4 @@ Esta wiki proporciona información esencial sobre el proyecto, incluyendo explic
 
 ---
 
-Para más detalles y actualizaciones, revisa los enlaces proporcionados. Si tienes preguntas o necesitas más información, no dudes en contactar con el equipo.
+Para más detalles y actualizaciones, revisa los enlaces proporcionados. Si tienes preguntas o necesitas más información, no dudes en contactar al equipo.
