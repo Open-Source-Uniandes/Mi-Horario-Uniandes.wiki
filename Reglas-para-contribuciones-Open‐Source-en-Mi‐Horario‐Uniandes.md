@@ -36,6 +36,7 @@ Una vez que tu código ha sido aprobado, se fusionará con la rama principal. Lo
 ## Pull Requests
 - Mantén los pull requests pequeños y centrados en un solo problema o mejora.
 - Incluye pruebas que demuestren la efectividad y la corrección de tu contribución.
+- Incluye tu nombre y contacto en la sección de colaboradores.
 
 ## Comunicación
 - Utiliza un lenguaje respetuoso y constructivo en los comentarios y discusiones.
