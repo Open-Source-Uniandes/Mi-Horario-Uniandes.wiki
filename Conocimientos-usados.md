@@ -1,4 +1,4 @@
-# Conocimientos Necesarios
+# Conocimientos usados
 
 Este proyecto requiere una comprensión sólida de los siguientes conceptos y tecnologías:
 
